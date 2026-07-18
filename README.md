@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./auri.png" width="170" alt="Auri, la mascota de Audix"/>
+
 # 🎧 Audix AI
 
 **Transforma audio, video y documentos en conocimiento accionable con IA.**
